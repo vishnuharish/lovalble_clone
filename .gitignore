@@ -1,0 +1,355 @@
+# ============================================
+# DevAgent - AI Code Generator .gitignore
+# ============================================
+
+# ============================================
+# Environment Variables & Secrets
+# ============================================
+.env
+.env.local
+.env.*.local
+*.env
+.env.production
+.env.development
+
+# API Keys (extra safety)
+*api_key*
+*secret*
+*.pem
+*.key
+api_keys.txt
+
+# ============================================
+# Python
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# ============================================
+# Poetry
+# ============================================
+poetry.lock
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================
+# DevAgent Specific
+# ============================================
+# Generated components (user output)
+generated/
+*/generated/
+
+# Temporary test outputs
+outputs/
+temp/
+tmp/
+*.tmp
+
+# Component cache
+.component_cache/
+
+# Quality evaluation cache
+.quality_cache/
+
+# ============================================
+# IDEs and Editors
+# ============================================
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains (general)
+.idea/
+*.iml
+out/
+
+# ============================================
+# Operating Systems
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Project Specific Files
+# ============================================
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+*.old
+*_backup
+*_old
+
+# ============================================
+# LangChain / LangGraph Specific
+# ============================================
+# Vector store databases
+chroma_db/
+faiss_index/
+*.faiss
+
+# LangSmith traces
+.langsmith/
+
+# LLM cache
+.llm_cache/
+*.cache
+
+# ============================================
+# Node.js (if using any JS tools)
+# ============================================
+node_modules/
+package-lock.json
+yarn.lock
+.npm/
+
+# ============================================
+# Generated Documentation
+# ============================================
+site/
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# ============================================
+# Testing
+# ============================================
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.coveragerc
+
+# ============================================
+# MyPy
+# ============================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ============================================
+# Pytype
+# ============================================
+.pytype/
+
+# ============================================
+# Cython
+# ============================================
+cython_debug/
+
+# ============================================
+# Keep These Files (Force Include)
+# ============================================
+# Ensure README is tracked
+!README.md
+!README.txt
+!*/README.md
+
+# Keep example .env template
+!.env.example
+!.env.template
+
+# Keep requirements files
+!requirements.txt
+!requirements-dev.txt
+
+# Keep documentation
+!docs/*.md
+!docs/**/*.md
+
+# Keep project structure markers
+!.gitkeep
+!*/gitkeep
+
+# Keep example components (if any)
+!examples/
+!examples/**/*
+
+# ============================================
+# Custom Ignores
+# ============================================
+# Add your custom patterns here
+
+# Large model files (if downloading locally)
+# *.bin
+# *.safetensors
+# *.onnx
+# models/
+
+# Ollama cache (usually system-wide)
+# .ollama/
+
+# Large data files
+# *.parquet
+# *.arrow
+# *.feather
+
+# Experimental / WIP files
+*_wip.*
+*_experimental.*
+scratch/
+sandbox/
